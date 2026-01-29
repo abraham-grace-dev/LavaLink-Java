@@ -1,0 +1,30 @@
+server:
+  port: 25635
+
+lavalink:
+  plugins:
+    # Use the 2025 stable version for YouTube
+    - dependency: "dev.lavalink.youtube:youtube-plugin:1.15.0"
+      snapshot: false
+  server:
+    password: "rqvenisgay"
+    sources:
+      youtube: false   # IMPORTANT: You must set this to false to use the plugin
+      soundcloud: true
+      bandcamp: true
+      spotify: true    # Note: Requires LavaSrc plugin to function
+      http: true
+
+# Plugin-specific configuration
+plugins:
+  youtube:
+    enabled: true
+    allowSearch: true
+    allowDirectVideoIds: true
+    allowDirectPlaylistIds: true
+    # We recommend WEB or ANDROID for best compatibility in 2025
+    clients:
+      - MUSIC
+      - ANDROID_TESTSUITE
+      - WEB
+      - TVHTML5EMBEDDED
